@@ -9,7 +9,7 @@ BepInEx 5 mods for **Boomerang Fu** (Steam, PC).
 
 ![8-player lobby](docs/screenshot_lobby_8_players.webp)
 
-> Arabic translation of the game (التعريب) is a separate mod: see the **BoomerangFu-Arabic** repository.
+> Arabic translation of the game (التعريب) is a separate mod: see **[BoomerangFu-Arabic](https://github.com/blbl25522-design/BoomerangFu-Arabic)**.
 
 ## Download & install
 
