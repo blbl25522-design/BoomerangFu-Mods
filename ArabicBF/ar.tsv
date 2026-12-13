@@ -1,0 +1,382 @@
+alert_disconnected	انقطع الاتصال
+alert_doublekill	قتل مزدوج
+alert_inthelead	في الصدارة
+alert_killingspree	سلسلة قتل
+alert_triplekill	قتل ثلاثي
+change_user	تغيير المستخدم
+character_avocado	أفوكادو
+character_bacon	بيكون
+character_banana	موزة
+character_bread	خبز
+character_bubbletea	شاي البوبا
+character_burger	برجر
+character_carrot	جزرة
+character_cheese	جبنة
+character_chips	بطاطس
+character_chocolate	شوكولاتة
+character_coconut	جوز الهند
+character_coffee	قهوة
+character_donut	دونات
+character_drumstick	فخذ دجاج
+character_eggplant	باذنجان
+character_fish	سمكة
+character_grapes	عنب
+character_hotsauce	صوص حار
+character_icecream	آيس كريم
+character_jelly	جيلي
+character_milk	حليب
+character_none	لا شيء
+character_pineapple	أناناس
+character_ramen	رامن
+character_saltandpepper	ملح وفلفل
+character_sushi	سوشي
+character_watermelon	بطيخ
+hint_dash	اندفاع
+hint_move	تحرك
+hint_movedown	تحرك للأسفل
+hint_moveleft	تحرك لليسار
+hint_moveright	تحرك لليمين
+hint_moveup	تحرك للأعلى
+hint_new	جديد
+hint_newcharacters	شخصيات جديدة متاحة
+hint_pullback	اسحب
+hint_slash	اضرب
+hint_struggle	قاوم
+hint_taunt	استفزاز
+hint_telekinesis	تحكم عن بعد
+hint_teleport	انتقال
+hint_throw	ارمِ
+language	العربية
+matchaward_accuratethrows	القناص الدقيق
+matchaward_closesecond	ثاني بفارق بسيط
+matchaward_doublekill	قتل مزدوج
+matchaward_goodcatch	إمساك رائع
+matchaward_inaccuratethrows	رمي عشوائي
+matchaward_lastplayerstanding	الناجي
+matchaward_leastdisarmed	الأقل فقداناً للسلاح
+matchaward_leastunitsmoved	الأكثر صبراً
+matchaward_longestkilldistance	قناص
+matchaward_moreteamkillsthankills	الخائن
+matchaward_mostbamboozled	الأكثر تشويشاً
+matchaward_mostblocks	أسرع ردة فعل
+matchaward_mostcontrolledkills	قاتل التحكم عن بعد
+matchaward_mostdashes	الأكثر اندفاعاً
+matchaward_mostdashesoverhazards	البهلوان
+matchaward_mostdeaths	وقود المدافع
+matchaward_mostdisarmedbyplayers	الأكثر فقداناً للسلاح
+matchaward_mostdiscsstolen	الانتهازي
+matchaward_mostdodges	بارع المراوغة
+matchaward_mostefficient	الأكثر كفاءة
+matchaward_mostexplosivekills	الأكثر تفجيراً
+matchaward_mostexplosivesuicides	سريع الانفجار
+matchaward_mostfallsuicides	السبّاح
+matchaward_mostfirekills	مشعل النار
+matchaward_mostfiresextinguished	الأكثر إطفاءً
+matchaward_mostflippedswitches	ملك المفاتيح
+matchaward_mostfrozenkills	كاسر الجليد
+matchaward_mostkills	آلة القتل
+matchaward_mostkillsafterdeath	الشبح المنتقم
+matchaward_mostkillswhilebamboozled	المقاتل المترنح
+matchaward_mostkillswhiledisarmed	من يحتاج سلاحاً؟
+matchaward_mostonfire	الأكثر اشتعالاً
+matchaward_mostorbitalthrows	سيد الهواء
+matchaward_mostoutofboundssuicides	بطيء التعلم
+matchaward_mostplayersdisarmed	الأكثر نزعاً للسلاح
+matchaward_mostpowerupscollected	الأكثر طمعاً
+matchaward_mostpushes	الدفّاع
+matchaward_mostpushkills	سيد الكاراتيه
+matchaward_mostspin	ملك الدوران
+matchaward_mostsquishdeaths	الأكثر انسحاقاً
+matchaward_mostsquishkills	مكبس النفايات
+matchaward_mostteamdeaths	ضحى من أجل الفريق
+matchaward_mostteamkills	لا يفرّق بين أحد
+matchaward_mostteleportdeaths	ضحية الانتقال
+matchaward_mostteleportkills	قاتل الانتقال
+matchaward_mostthrowkills	الرامي السريع
+matchaward_mosttimeaiming	الاستراتيجي
+matchaward_mosttimedisguised	سيد التخفي
+matchaward_mosttimeholdinggoldendisc	صائد الذهب
+matchaward_mosttimeinplants	رامبو
+matchaward_mosttimeoutofbounds	الأكثر خروجاً عن الحدود
+matchaward_mosttimeslimed	الأكثر تجمداً
+matchaward_mostunarmed	الأكثر بلا سلاح
+matchaward_mostunitsmoved	الأكثر حماساً
+matchaward_needlessviolence	عنف زائد
+matchaward_noaward	الأكثر انضباطاً
+matchaward_nodashes	لم يندفع أبداً
+matchaward_nokills	مسالم غالباً
+matchaward_onlymeleekills	قتل بالضرب فقط
+matchaward_onlythrowkills	قتل بالرمي فقط
+matchaward_pacifist	مسالم
+matchaward_shortestkilldistance	وجهاً لوجه
+matchaward_swordsmanship	فن المبارزة
+matchaward_triplekill	قتل ثلاثي
+powerup_controlleddisc	تحكم عن بعد
+powerup_dashthroughwalls	اندفاع عبر الجدران
+powerup_decoy	طُعم
+powerup_disguise	تخفٍّ
+powerup_drilldisc	بومرنغ مثقاب
+powerup_explosivedisc	بومرنغ متفجر
+powerup_extradisc	بومرنغ إضافي
+powerup_firedisc	بومرنغ ناري
+powerup_icedisc	بومرنغ جليدي
+powerup_movefaster	كافيين
+powerup_multidisc	بومرنغ متعدد
+powerup_random	عشوائي
+powerup_retrievaldisc	بومرنغ السحب
+powerup_reverseinputs	مشوّش
+powerup_shield	درع
+powerup_shrinkingbounds	باتل رويال
+powerup_teleportdisc	بومرنغ الانتقال
+title_firstkillwins	أول قتل يفوز
+title_go	انطلق
+title_ready	استعد
+title_tiebreaker	كسر التعادل
+title_warmup	إحماء
+ui_2mins	دقيقتان
+ui_30secs	30 ثانية
+ui_6players	6 لاعبين
+ui_add_bot	أضف بوت
+ui_add_bots	أضف بوتات
+ui_all	الكل
+ui_alt_character	بدّل الشخصية
+ui_apply	تطبيق
+ui_audio	الصوت
+ui_back	رجوع
+ui_backtomenu	العودة للقائمة
+ui_binding_missing	غير محدد
+ui_binding_pressanykey	اضغط أي زر
+ui_boomerangs	البومرنغات
+ui_borderless	بدون حواف
+ui_bot	بوت
+ui_bots_0	بدون بوتات
+ui_bots_1	بوت واحد
+ui_bots_2	بوتان
+ui_bots_3	3 بوتات
+ui_bots_4	4 بوتات
+ui_bots_5	5 بوتات
+ui_bots_join_blue_team	البوتات مع الفريق البارد
+ui_bots_join_both_teams	البوتات مع الفريقين
+ui_caredition	نسخة السيارة
+ui_category_original	الخرائط الأصلية
+ui_change_hat	غيّر الزي
+ui_change_team	غيّر الفريق
+ui_character	الشخصية
+ui_configure	ضبط
+ui_confirm	تأكيد
+ui_continue	متابعة
+ui_controllerconnected	تم توصيل الذراع
+ui_controllerdisconnected	تم فصل الذراع
+ui_controls	التحكم
+ui_credits	فريق العمل
+ui_credits_crankywatermelon	لعبة من Cranky Watermelon
+ui_credits_createdbypk	من صنع Paul Kopetko
+ui_credits_fmod	صُنعت باستخدام FMOD Studio من Firelight Technologies Pty Ltd.
+ui_credits_job_3dartist	فنان ثلاثي الأبعاد
+ui_credits_job_animator	التحريك
+ui_credits_job_artdirector	المدير الفني
+ui_credits_job_composer	الموسيقى الأصلية
+ui_credits_job_conceptart	رسوم مفاهيمية إضافية
+ui_credits_job_designer	مصمم اللعبة
+ui_credits_job_developer	مطور اللعبة
+ui_credits_job_environmentartist	فنانو البيئة
+ui_credits_job_hats	الأزياء
+ui_credits_job_illustrator	الرسوم الرئيسية
+ui_credits_job_leveldesigner	مصممو المراحل
+ui_credits_job_localisation	الترجمة
+ui_credits_job_porting	النقل للمنصات
+ui_credits_job_productionmanager	مدير الإنتاج
+ui_credits_job_projectmanager	مدير المشروع
+ui_credits_job_publishing	الناشر (اليابان)
+ui_credits_job_qaprojectmanager	مدير مشروع ضمان الجودة
+ui_credits_job_qateamleader	قائد فريق الاختبار
+ui_credits_job_qatesters	فريق الاختبار
+ui_credits_job_qualityassurance	ضمان الجودة
+ui_credits_job_sounddesigner	مصمم الصوت
+ui_credits_thanksto	شكر خاص لـ
+ui_custom	مخصص
+ui_custom_maps	الخرائط
+ui_custom_maps_error_body	يجب أن تختار خريطة واحدة على الأقل!
+ui_custom_maps_error_heading	لم تختر أي خريطة
+ui_custom_rules	التعديلات
+ui_deathmatch	كل واحد لحاله
+ui_demo	نسخة تجريبية
+ui_demo_button	العب التجربة
+ui_dlc_link	متوفر الآن
+ui_dlc_title_a	حزمة النكهات الطازجة
+ui_dlc_title_b	إضافة الحلويات
+ui_dlc_title_c	إضافة أكل الشارع
+ui_eShop_link	النسخة الكاملة متوفرة الآن
+ui_easy	سهل
+ui_equip_now	البس الآن
+ui_extras	إضافات
+ui_extreme	قوية
+ui_fight	قاتل!
+ui_fullscreen	ملء الشاشة
+ui_fullversion	اللعبة الكاملة متوفرة\nعلى الكمبيوتر والأجهزة
+ui_fullversion_advert_characters	شخصيات أكثر
+ui_fullversion_advert_description	افتح في النسخة الكاملة:
+ui_fullversion_advert_players	حتى 6 لاعبين!
+ui_fullversion_advert_powerups	قدرات أكثر
+ui_fullversion_advert_title	شكراً لتجربة النسخة التجريبية!
+ui_gameplay	اللعب
+ui_gentle	خفيفة
+ui_goldenboomerang	البومرنغ الذهبي
+ui_graphics	الرسومات
+ui_hard	صعب
+ui_hat	الزي
+ui_heading_bot_difficulty	صعوبة البوتات
+ui_heading_controls	التحكم
+ui_heading_game_mode	طور اللعب
+ui_heading_gameplay	اللعب
+ui_heading_graphics	الرسومات
+ui_heading_keyboard_1	كيبورد 1
+ui_heading_keyboard_2	كيبورد 2
+ui_heading_lobby	اختر الشخصيات
+ui_heading_pick_teams	اختر الفرق
+ui_helper_autobalance_on	أعطِ دروعاً للاعبين الخاسرين
+ui_helper_conventionmode_on	اطرد اللاعبين الخاملين واعرض لعباً تجريبياً
+ui_helper_custommaps	اختر الخرائط
+ui_helper_customrules	عدّل القوانين على ذوقك
+ui_helper_deathmatch	الكل أعداء
+ui_helper_edgeprotection_extreme	امنع اللاعبين من السقوط من الحواف
+ui_helper_edgeprotection_gentle	ادفع اللاعبين بلطف بعيداً عن الحواف
+ui_helper_fight	يلا نبدأ!
+ui_helper_goldenboomerang	احتفظ بالبومرنغ الذهبي
+ui_helper_hideandseek	ابحث عن خصومك
+ui_helper_homing_on	البومرنغ يطير أقرب قليلاً للأعداء
+ui_helper_pullback_on	اضغط مطولاً على "ارمِ" لسحب البومرنغ الواقع
+ui_helper_recordreplays_off	قد يحسن الأداء
+ui_helper_recordreplays_on	احفظ الإعادات وصدّرها كصور GIF
+ui_helper_sharedkeyboard_on	تنبيه: أغلب الكيبوردات تتجاهل بعض الضغطات!
+ui_helper_teamup	العب في فرق
+ui_helper_victorycondition_kills	الأكثر قتلاً يفوز
+ui_helper_victorycondition_laststanding	آخر لاعب حي يفوز
+ui_helper_warmupround_on	لا تُحسب النقاط في الجولة الأولى
+ui_helper_xinput_off	استخدم أكثر من 4 أذرع Xbox معاً. يجب أيضاً إيقاف "Xbox Configuration Support" في إعدادات أذرع Steam Big Picture.
+ui_helper_xinput_on	الإعداد المناسب لأغلب الأذرع
+ui_hide	اختبئ
+ui_hideandseek	الغميضة
+ui_hideandseek_closeyoureyes	{0}\nأغمض عينيك
+ui_hideandseek_hide	الكل يختبئ!
+ui_hideandseek_hiders	المختبئون
+ui_hideandseek_hiderswin	فاز المختبئون!
+ui_hideandseek_openyoureyes	{0}\nافتح عينيك!
+ui_hideandseek_seek	ابحث
+ui_hideandseek_seeker	الباحث
+ui_hideandseek_seekertitle	{0}\nهو الباحث
+ui_hideandseek_seekerwins	{0} فاز!
+ui_hidetimelimit_long	20 ثانية
+ui_hidetimelimit_medium	15 ثانية
+ui_hidetimelimit_short	10 ثوانٍ
+ui_hold	مطوّل
+ui_instant	فوري
+ui_instructions_controlleddisc	اضغط مطولاً على "ارمِ" لتحريك البومرنغ بعقلك
+ui_instructions_disguise	قف بلا حركة لتندمج مع المكان
+ui_instructions_shrinkingbounds	حدود الساحة ستضيق من حولك
+ui_instructions_teleportdisc	اضغط "اندفاع" لتنتقل إلى البومرنغ
+ui_join	انضم
+ui_kills	القتل
+ui_label_autobalance	توازن تلقائي
+ui_label_availablepowerups	القدرات المتاحة
+ui_label_botswearhats	البوتات تلبس قبعات
+ui_label_conventionmode	وضع المعارض
+ui_label_edgeprotection	حماية من السقوط
+ui_label_freezeframes	تجميد اللقطة
+ui_label_friendlyfire	إصابة الحلفاء
+ui_label_fullscreen	وضع الشاشة
+ui_label_hidetimelimit	وقت الاختباء
+ui_label_homing	التتبع
+ui_label_keyboardconfig	أزرار الكيبورد
+ui_label_matchlength	طول المباراة
+ui_label_music_volume	صوت الموسيقى
+ui_label_playersHaveLives	الأرواح لكل خريطة
+ui_label_pullback	السحب
+ui_label_quality	الجودة
+ui_label_recordreplays	تسجيل الإعادات
+ui_label_resolution	الدقة
+ui_label_screenshake	اهتزاز الشاشة
+ui_label_seekattempts	محاولات البحث
+ui_label_seektimelimit	وقت البحث
+ui_label_selectedmaps	الخرائط المختارة
+ui_label_sfx_volume	صوت المؤثرات
+ui_label_sharedkeyboard	كيبورد مشترك
+ui_label_showhints	إظهار التلميحات
+ui_label_slowmo	تأثير الحركة البطيئة
+ui_label_suddendeath	وقت الموت المفاجئ
+ui_label_teamrevives	إحياء أعضاء الفريق
+ui_label_vibration	اهتزاز الذراع
+ui_label_victorycondition	شرط الفوز
+ui_label_vsync	المزامنة العمودية
+ui_label_warmuplevel	جولة إحماء
+ui_label_xinput	استخدم Xinput للأذرع
+ui_language	اللغة
+ui_language_names	العربية
+ui_laststanding	آخر واحد حي
+ui_locked	مقفل
+ui_long	طويل
+ui_match_rules	قوانين المباراة
+ui_medium_difficulty	متوسط
+ui_none	لا شيء
+ui_off	إيقاف
+ui_on	تشغيل
+ui_options	الإعدادات
+ui_paused	إيقاف مؤقت
+ui_player_prefix	P
+ui_playersHaveLives_2	روحان
+ui_playersHaveLives_3	3 أرواح
+ui_playersHaveLives_4	4 أرواح
+ui_playersHaveLives_5	5 أرواح
+ui_playersHaveLives_off	روح واحدة
+ui_powerup_spawn_rate	معدل ظهور القدرات
+ui_powerup_spawn_rate_fast	2x
+ui_powerup_spawn_rate_normal	1x
+ui_powerup_spawn_rate_slow	0.5x
+ui_powerups	القدرات
+ui_preparingreplay	جاري تجهيز الإعادة...
+ui_pressanybutton	اضغط أي زر
+ui_progress_suffix_nummatchesremaining	باقي {[num_matches_remaining]} مباريات لفتح الجائزة التالية
+ui_progress_suffix_unlocked	فتحت جائزة جديدة!
+ui_purchased	تم الشراء
+ui_quality_high	عالية
+ui_quality_low	منخفضة
+ui_quality_medium	متوسطة
+ui_quick	سريع
+ui_quit	خروج
+ui_quit_match	الخروج من المباراة
+ui_ready	جاهز؟
+ui_ready_plural	جاهزين؟
+ui_rematch	إعادة المباراة
+ui_remove_bot	احذف بوت
+ui_reset_all	استعادة الافتراضي
+ui_resume	استئناف
+ui_savechanges	حفظ التغييرات
+ui_savedreplay	تم الحفظ
+ui_savereplay	احفظ الإعادة
+ui_savingreplay	جاري الحفظ...
+ui_seekattempts_limited	قليلة جداً
+ui_seekattempts_normal	عادية
+ui_seekattempts_plenty	بلا حدود
+ui_seektimelimit_normal	عادي
+ui_seektimelimit_short	قصير
+ui_seektimelimit_unlimited	طويل جداً
+ui_selectedmaps_all	كل الخرائط
+ui_selectedmaps_custom	مخصص
+ui_selectedmaps_dlc	الإضافات فقط
+ui_selectedmaps_dlcthree	إضافة أكل الشارع
+ui_selectedmaps_dlctwo	إضافة الحلويات
+ui_selectedmaps_original	الأصلية فقط
+ui_standard	عادي
+ui_start	ابدأ
+ui_suffix_joined	انضم
+ui_suffix_restoredefaults	استعادة الافتراضي
+ui_suffix_to_begin	للبدء
+ui_suffix_wins	فاز!
+ui_teamblue	الفريق البارد
+ui_teamred	الفريق الحار
+ui_teams	فرق
+ui_teamup	العب كفريق
+ui_title_draw	تعادل!
+ui_warmup_message	جولة إحماء
+ui_windowed	نافذة
+ui_wishlist	متوفرة على Steam
