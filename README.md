@@ -13,6 +13,10 @@ BepInEx 5 mods for **Boomerang Fu** (Steam, PC). Each mod is a separate download
 
 ## Download & install
 
+**Easiest:** download **BoomerangFu_AllMods_v1.2.0.zip** from **[Releases](../../releases)** (all four mods in one file), extract it into the game folder (`Steam > Boomerang Fu > Manage > Browse local files`) and start the game.
+
+Or install single mods:
+
 1. Download the zips from **[Releases](../../releases)**.
 2. **Players8_MOD_v1.1.0.zip**: extract everything into the game folder
    (`Steam > Boomerang Fu > Manage > Browse local files`). BepInEx is included.
@@ -74,6 +78,10 @@ To remove one mod, delete its folder in `BepInEx\plugins`. To remove everything:
 - **ArabicBF:** تعريب كامل للعبة: القوائم والإعدادات وأطوار اللعب والشخصيات والقدرات، و"استعد" و"انطلق" والجوائز، بكتابة صحيحة من اليمين لليسار.
 
 **التثبيت:**
+
+**الأسهل:** حمّل `BoomerangFu_AllMods_v1.2.0.zip` من صفحة **Releases** (كل المودات في ملف واحد)، وفك ضغطه في مجلد اللعبة، وشغّل اللعبة.
+
+أو ثبّت مودات منفصلة:
 
 1. حمّل الملفات من صفحة **Releases**.
 2. فك ضغط `Players8_MOD_v1.1.0.zip` داخل مجلد اللعبة (فيه BepInEx). للوصول للمجلد: ستيم ← كليك يمين على اللعبة ← Manage ← Browse local files.
